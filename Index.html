@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Cyber Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hud">
+    <div>SCORE: <span id="score">0</span></div>
+    <div>HIGH: <span id="highScore">0</span></div>
+    <div>HP: <span id="hp">100</span>%</div>
+  </div>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="overlay" class="overlay">
+    <h1 id="overlayTitle">CYBER SHOOTER</h1>
+    <p id="overlaySub">Geser / Arrow Keys untuk gerak • Auto-fire aktif</p>
+    <button id="startBtn">START SYSTEM</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
