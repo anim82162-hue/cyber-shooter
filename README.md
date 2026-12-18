@@ -1,2 +1,13 @@
-# cyber-shooter
-2D neon arcade space shooter built with single-file HTML5 Canvas, CSS, and vanilla JavaScript. Supports touch/drag &amp; keyboard controls, auto-fire, particle explosions, and localStorage high score.
+# Cyber Shooter
+
+Game arcade 2D berbasis HTML5 Canvas bertema dark-mode neon.
+
+## Fitur
+- Kontrol touch/drag (HP) & WASD / Arrow Keys (desktop)
+- Auto-fire dan tingkat kesulitan dinamis
+- Efek partikel ledakan neon
+- High score otomatis tersimpan di `localStorage`
+
+## Menjalankan Lokal
+```bash
+python3 -m http.server 8000
